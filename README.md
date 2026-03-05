@@ -11,6 +11,7 @@
   "status": "pending | completed",
   "createdAt": "timestamp"
 }
+```
 
 # API Design Table
 
