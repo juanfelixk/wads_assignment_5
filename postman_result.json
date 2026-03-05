@@ -1,0 +1,390 @@
+{
+  "info": {
+    "_postman_id": "4b0fcca9-6fb2-461d-ab59-2d219faed6de",
+    "name": "Juan Assignment Logbook API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52939323",
+    "_collection_link": "https://go.postman.co/collection/52939323-4b0fcca9-6fb2-461d-ab59-2d219faed6de?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get all assignment",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/v1/assignments",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "v1",
+            "assignments"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get all assignment",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/v1/assignments",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "assignments"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "vary",
+              "value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 05 Mar 2026 12:15:35 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"data\": []\n}"
+        }
+      ]
+    },
+    {
+      "name": "Create new assignment",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\"title\":\"ADA Homework\",\n\"course\":\"Algorithm Design\",\n\"dueDate\":\"2026-03-10\",\n\"status\":\"pending\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/v1/assignments",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "v1",
+            "assignments"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Create new assignment",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n\"title\":\"ADA Homework\",\n\"course\":\"Algorithm Design\",\n\"dueDate\":\"2026-03-10\",\n\"status\":\"pending\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/assignments",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "assignments"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "vary",
+              "value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 05 Mar 2026 12:15:05 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"c83db9b9-6d23-4156-99dc-9536324c4a55\",\n    \"title\": \"ADA Homework\",\n    \"course\": \"Algorithm Design\",\n    \"dueDate\": \"2026-03-10\",\n    \"status\": \"pending\",\n    \"createdAt\": \"2026-03-05T12:15:05.241Z\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get assignment details",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Get assignment details",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/v1/assignments/c83db9b9-6d23-4156-99dc-9536324c4a55",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "assignments",
+                "c83db9b9-6d23-4156-99dc-9536324c4a55"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "vary",
+              "value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 05 Mar 2026 12:15:18 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"c83db9b9-6d23-4156-99dc-9536324c4a55\",\n    \"title\": \"ADA Homework\",\n    \"course\": \"Algorithm Design\",\n    \"dueDate\": \"2026-03-10\",\n    \"status\": \"pending\",\n    \"createdAt\": \"2026-03-05T12:15:05.241Z\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Update assignment",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n\"title\":\"Updated ADA Homework\",\n\"status\":\"completed\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/v1/assignments/52ddd65f-5665-4349-8006-9bd8a3cceb7a",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "v1",
+            "assignments",
+            "52ddd65f-5665-4349-8006-9bd8a3cceb7a"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Update assignment",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n\"title\":\"Updated ADA Homework\",\n\"status\":\"completed\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/v1/assignments/c83db9b9-6d23-4156-99dc-9536324c4a55",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "assignments",
+                "c83db9b9-6d23-4156-99dc-9536324c4a55"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "vary",
+              "value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 05 Mar 2026 12:15:22 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"id\": \"c83db9b9-6d23-4156-99dc-9536324c4a55\",\n    \"title\": \"Updated ADA Homework\",\n    \"course\": \"Algorithm Design\",\n    \"dueDate\": \"2026-03-10\",\n    \"status\": \"completed\",\n    \"createdAt\": \"2026-03-05T12:15:05.241Z\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Delete assignment",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": [
+        {
+          "name": "Delete assignment",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/v1/assignments/c83db9b9-6d23-4156-99dc-9536324c4a55",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "v1",
+                "assignments",
+                "c83db9b9-6d23-4156-99dc-9536324c4a55"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "vary",
+              "value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "Date",
+              "value": "Thu, 05 Mar 2026 12:15:31 GMT"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Assignment deleted successfully\"\n}"
+        }
+      ]
+    }
+  ]
+}
